@@ -1,0 +1,3 @@
+<!-- Visual Screen Effects -->
+<div id="speed-vignette" class="fixed inset-0 z-10"></div>
+<div id="flash-overlay" class="fixed inset-0 z-10"></div>
